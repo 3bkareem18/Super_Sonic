@@ -1,0 +1,110 @@
+.user-page {
+  padding: 20px;
+  color: white;
+  background-color: #0f0f0f;
+  min-height: 100vh;
+}
+
+.user-actions {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.user-actions .btn-new,
+.user-actions .btn-export {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btn-new {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.btn-export {
+  background-color: #374151;
+  color: white;
+}
+
+.user-table-wrapper {
+  background: linear-gradient(135deg, #00BFA6, #5E35B1);
+  border-radius: 12px;
+  padding: 10px;
+  overflow-x: auto;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.user-table th,
+.user-table td {
+  padding: 14px 12px;
+  text-align: left;
+  color: white;
+}
+
+.user-table th {
+  font-weight: 600;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.user-table tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.status-badge {
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.status-badge.active {
+  background-color: #16a34a;
+  color: white;
+}
+
+.status-badge.suspended {
+  background-color: #dc2626;
+  color: white;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.btn-action {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  color: white;
+}
+
+.btn-action.view {
+  background: linear-gradient(135deg, #00BFA6, #5E35B1);
+}
+
+.btn-action.edit {
+  background: linear-gradient(135deg, #00BFA6, #5E35B1);
+}
+
+.btn-action.delete {
+  background: linear-gradient(135deg, #00BFA6, #5E35B1);
+}
+
+.btn-action.more {
+  background: linear-gradient(135deg, #00BFA6, #5E35B1);
+}

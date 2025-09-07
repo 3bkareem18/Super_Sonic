@@ -1,0 +1,23 @@
+.analytics{
+    position: relative;
+    display: flex;
+    z-index: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.analytics header{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    font-weight: bold;
+}
+
+.analytics header .followers{
+    color: #5E35B1;
+}
+
+.analytics header .earnings{
+    color: #00BFA6;
+}
